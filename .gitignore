@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pt
+*.json
+*.log
+data/
+out/
+checkpoints*/
